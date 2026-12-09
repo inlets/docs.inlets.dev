@@ -335,7 +335,7 @@ Monitoring in inlets allows for you to monitor the reliability of your clients a
 
 ## How much does inlets cost?
 
-Monthly and annual subscriptions are available via Gumroad.
+Subscriptions are available via Polar.
 
 You can also purchase a static license for offline or air-gapped environments.
 
@@ -343,7 +343,8 @@ For more, see the [Pricing page](https://inlets.dev/pricing/)
 
 ## What happens when the license expires?
 
-If you're using a Gumroad license, and keep your billing relationship active, then the software will work for as long as you keep paying. The Gumroad license server needs to be reachable by the inlets client.
+If you're using a subscription license, keep your subscription active and
+make sure the inlets client can reach the license provider for validation.
 
 If you're using a static license, then the software will continue to run, even after your license has expired, unless you restart the software. You can either rotate the token on your inlets clients in an automated or manual fashion, or purchase a token for a longer period of time up front.
 
